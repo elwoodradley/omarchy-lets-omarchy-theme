@@ -25,4 +25,4 @@ An independent fan theme, unaffiliated with Panasonic.
 
 The nine wallpapers include the original 2020 SV and RZ designs and seven fan adaptations of [Panasonic’s Let’s Note wallpapers](https://connect.panasonic.com/jp-ja/products-services/letsnote/contents/wallpaper). The SZ lettering combines the S and Z from the two series. Trackpad Orbit borrows the shape of the circular touchpad, and Twin Drive carries the model number and year in lights.
 
-Panasonic artwork © Panasonic and its respective rights holders. Used with permission. Omarchy marks belong to their respective owners.
+Panasonic artwork © Panasonic and its respective rights holders. Omarchy marks belong to their respective owners.
